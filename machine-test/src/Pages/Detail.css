@@ -1,0 +1,25 @@
+.detail{
+    padding: 20px;
+    border: none;
+    background: white;
+    box-shadow: gray 0px 0px 10px 0px;
+    margin: auto;
+    width: 50%;
+    border-radius: 10px;
+    margin-top: 200px;
+}
+p{
+    font-size: 16px;
+    color: gray;
+}
+.listbtn{
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: black;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 600px;
+}
